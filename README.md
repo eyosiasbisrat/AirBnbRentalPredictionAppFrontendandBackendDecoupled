@@ -279,18 +279,7 @@ python --version
 │  XGBoost Model      │  (joblib)
 │  (Predictions)      │
 └─────────────────────┘
-```
 
-## Project Team & Credits
-
-- **Institution**: McCombs School of Business (UT Austin)
-- **Program**: AI & Machine Learning Certification
-- **Course**: Model Deployment: Week 2 - Containerization
-- **Partner**: Great Learning
-
-## License
-
-This project is part of an educational certification program. Please refer to course guidelines for usage and distribution policies.
 
 ## Next Steps
 
